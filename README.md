@@ -400,11 +400,7 @@ void Environment::display() const {
 # 呂阡旗(組長):
 開發物件main.cpp
 
-開發物件Cat.h,Cat.cpp
-
-Location.h&.cpp                  
-
-Environment .h&.cpp
+開發物件Cat.h,Cat.cpp                
 
 Readme.md編輯撰寫
 
