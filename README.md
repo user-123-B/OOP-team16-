@@ -387,6 +387,7 @@ void Environment::display() const {
 ![image](https://github.com/user-attachments/assets/b1012fdb-b15b-4472-a566-606108932589)
 //
 //此張截圖為使用eat函示三次之後之結果
+//
 ![image](https://github.com/user-attachments/assets/dbc2bbaa-f8cd-45b3-aced-cf65994d9016)
 //
 //此張截圖為抵達eatLimit後會有之反應 按下sleep之後所有之limit值皆會被重製
@@ -395,9 +396,8 @@ void Environment::display() const {
 //
 //此張截圖證明limit值被重新設定
 
-
 # 分工資訊:
-呂阡旗(組長):
+# 呂阡旗(組長):
 開發物件main.cpp
 
 開發物件Cat.h,Cat.cpp
@@ -408,14 +408,14 @@ Environment .h&.cpp
 
 Readme.md編輯撰寫
 
-張紘睿:
+# 張紘睿:
 開發物件Pet.h,Pet.cpp
 
 PPT製作
 
 Readme.md編輯撰寫
 
-張育嘉:
+# 張育嘉:
 開發物件Dog.h,Dog.cpp
 
 Location.h&.cpp  
