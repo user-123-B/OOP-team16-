@@ -7,7 +7,8 @@
 # UML圖介紹說明:                                                                                                
  <<abstract>>:表示這是抽象類別，不能直接建立物件，需由子類別（如 Cat、Dog）繼承與實作。
 # PET
-protected:
+
+# protected:
 #name, #breed, #color:
 表示是 protected 保護成員，子類別可以存取，外部不可。
 
@@ -20,7 +21,8 @@ protected:
 #currentLocation: Location*
 指向 Location 物件的指標，表示寵物目前所在的位置。
 # PET
-public:
+
+# public:
 +Pet(...)
 建構子，初始化寵物基本資料。 
 Pet::Pet(const string& name, const string& breed, const string& color)
@@ -73,13 +75,15 @@ void Pet::increaseBond(int amount) {
 }
 
 # Cat & Dog（繼承自 Pet）
-private:
+
+# private:
 
 -eat,play,train,sleep Count :
 每日互動計數器，用來限制互動次數。
 int eatCount, playCount, trainCount, sleepCount;
 
-public:                      
+# public: 
+
 +Cat(...)  
 建構子，初始化屬性與父類構造。
 Cat::Cat(const string& name, const string& breed, const string& color) : Pet(name, breed, color),
@@ -156,16 +160,19 @@ void Cat::reactToEnvironment() {
     }
 }
 
-Dog 類別（繼承自 Pet） 幾乎與 Cat 相同，
+# Dog 類別（繼承自 Pet） 幾乎與 Cat 相同
+
 差別在於方法實作內容不同（例如狗喜歡晴天、會訓練接飛盤等）
 
 +Dog(...)  
 建構子，初始化屬性與父類構造。
+
 Dog::Dog(const string& name, const string& breed, const string& color) : Pet(name, breed, color),
     eatCount(0), playCount(0), trainCount(0), sleepCount(0) {}
 
 +eat()、+play() 、+train()、+sleep:
 覆寫（override）父類方法，定義貓的專屬反應與行為。
+
 void Dog::eat() {
     if (eatCount >= eatLimit) {
         cout << getName() << " 旺旺，可能吃太飽了，想拉屎了。\n";
@@ -219,6 +226,7 @@ void Dog::sleep() {
 
 +reactToEnvironment():        
 根據 Location 的Environment 做出特定反應。
+
 void Dog::reactToEnvironment() {
     if (getLocation() == nullptr) return;
     
@@ -236,7 +244,8 @@ void Dog::reactToEnvironment() {
 }
 
 # Location
-private:   
+
+# private:   
 
 -name:
 地點名稱（如：家、公園）。
@@ -246,7 +255,7 @@ string name;
 地點的環境狀況，包括天氣與溫度。屬於「組合關係」。
 Environment env;
 
-public:    
+# public:    
 
 +Location 建構子
 初始化地點與環境物件
@@ -300,7 +309,7 @@ string weather;
 溫度（int，例如 25°C）。
 int temperature;
 
-public:
+# public:
 
 Environment 建構子
 初始化天氣與溫度情況
@@ -370,25 +379,16 @@ void Environment::display() const {
 - 玩家每次互動後可選擇繼續或結束互動
 - 遊戲流程以選單輪詢方式進行，操作簡單明瞭
 
-# 程式如何安裝執行(圖文講解):
-到VirtualPet檔案夾 下載所有內容檔 放到編譯器上即可開始
 # 程式畫面截圖(輸出結果):
+
 ![image](https://github.com/user-attachments/assets/799f625e-8bf6-452c-99a7-7e5c5b0005d9)
-
-![image](https://github.com/user-attachments/assets/230a8621-e646-41d0-bfd0-0db0fe6fef70)
-
-![image](https://github.com/user-attachments/assets/116bc7f8-96e9-4543-a49f-05175426888f)
-
-![image](https://github.com/user-attachments/assets/640f6292-5902-4245-bfae-ba5e248ea84b)
-
-![image](https://github.com/user-attachments/assets/b1012fdb-b15b-4472-a566-606108932589)
-
-![image](https://github.com/user-attachments/assets/dbc2bbaa-f8cd-45b3-aced-cf65994d9016)
 
 ![image](https://github.com/user-attachments/assets/eb4fcafb-e73a-42e8-902a-a22e566d8551) 
 
 # 分工資訊:
+
 # 呂阡旗(組長):
+
 開發物件main.cpp
 
 開發物件Cat.h,Cat.cpp                
@@ -396,6 +396,7 @@ void Environment::display() const {
 Readme.md編輯撰寫
 
 # 張紘睿:
+
 開發物件Pet.h,Pet.cpp
 
 PPT製作
@@ -403,6 +404,7 @@ PPT製作
 Readme.md編輯撰寫
 
 # 張育嘉:
+
 開發物件Dog.h,Dog.cpp
 
 Location.h&.cpp  
