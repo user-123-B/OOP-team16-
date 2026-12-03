@@ -385,6 +385,10 @@ void Environment::display() const {
 
 ![image](https://github.com/user-attachments/assets/eb4fcafb-e73a-42e8-902a-a22e566d8551) 
 
+<img width="800" height="400" alt="螢幕擷取畫面 2026-12-02 163750" src="https://github.com/user-attachments/assets/8bdff4b8-0f07-4fde-9b9f-31fa08b3320b" />
+
+<img width="800" height="400" alt="螢幕擷取畫面 2026-12-02 164055" src="https://github.com/user-attachments/assets/472f9bcc-9bd6-49ab-8fa1-691adb01fac4" />
+
 # 分工資訊:
 
 # 呂阡旗(組長):
